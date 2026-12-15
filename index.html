@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Antônio Cauan">
+  <meta name="description" content="Jogo educativo de Biologia: do DNA à proteína. Projeto de Antônio Cauan.">
+  <title>Missão Código da Vida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" role="main"></div>
+  <div id="aviso" class="so-leitor" aria-live="polite"></div>
+  <footer>Missão Código da Vida · Projeto de <strong>Antônio Cauan</strong></footer>
+
+  <dialog id="tabela" aria-labelledby="tabela-titulo">
+    <div class="tabela-cab">
+      <h2 id="tabela-titulo">Tabela de códons (RNA)</h2>
+      <button class="btn" id="fechar-tabela">Fechar</button>
+    </div>
+    <p class="tabela-ajuda">Linha = 1ª base · Coluna = 2ª base · dentro da célula = 3ª base</p>
+    <div id="tabela-corpo"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
